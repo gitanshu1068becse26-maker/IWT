@@ -1,0 +1,122 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2vw;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            flex: 2;
+        }
+
+        .sidebar {
+            background-color: lightblue;
+            padding: 20px;
+            flex: 1;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: block;
+                padding: 5px;
+            }
+
+            header {
+                font-size: 5vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Education</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Latest News</h2>
+            <h3>Technology Updates</h3>
+            <p>Technology is making our lives easier.</p>
+
+            <h3>Sports News</h3>
+            <p>Players are preparing for upcoming matches.</p>
+
+            <h3>Education News</h3>
+            <p>Online learning is helping students.</p>
+        </div>
+
+        <div class="sidebar">
+            <h2>Trending News</h2>
+            <p>Cricket News</p>
+            <p>World News</p>
+            <p>Latest Updates</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright 2026 Daily News</p>
+    </footer>
+
+</body>
+</html>
