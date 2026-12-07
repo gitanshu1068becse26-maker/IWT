@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightyellow;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .item {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            border: 2px solid brown;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .item img {
+            width: 100%;
+            height: 140px;
+            border-radius: 8px;
+        }
+
+        .item h2 {
+            color: brown;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+            }
+
+            .item {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <img src="https://placehold.co/300x200?text=Pizza" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza.</p>
+            <p class="price">Price: Rs. 199</p>
+        </div>
+
+        <div class="item">
+            <img src="https://placehold.co/300x200?text=Burger" alt="Burger">
+            <h2>Burger</h2>
+            <p>Fresh and tasty burger.</p>
+            <p class="price">Price: Rs. 99</p>
+        </div>
+
+        <div class="item">
+            <img src="https://placehold.co/300x200?text=Pasta" alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Creamy white sauce pasta.</p>
+            <p class="price">Price: Rs. 149</p>
+        </div>
+
+        <div class="item">
+            <img src="https://placehold.co/300x200?text=Sandwich" alt="Sandwich">
+            <h2>Sandwich</h2>
+            <p>Fresh vegetable sandwich.</p>
+            <p class="price">Price: Rs. 79</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
