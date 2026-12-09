@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f6fc;
+            color: #222;
+        }
+
+        header {
+            background-color: #b5121b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        a:focus, button:focus, input:focus, select:focus,
+        textarea:focus {
+            outline: 3px solid orange;
+            outline-offset: 3px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section, article, aside {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: #b5121b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chitkara University Student Portal</h1>
+    <p>Welcome to the Student Information Portal</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#registration">Registration</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+    <section id="home">
+        <h2>Welcome Students</h2>
+        <img src="image.png"
+             alt="Students studying on a college campus">
+        <p>Access course information, college updates and student services
+           through this portal.</p>
+    </section>
+
+    <article id="courses">
+        <h2>Available Courses</h2>
+        <ul>
+            <li>B.Tech Computer Science</li>
+            <li>Bachelor of Business Administration</li>
+            <li>Bachelor of Computer Applications</li>
+        </ul>
+    </article>
+
+    <section id="registration">
+        <h2>Student Registration Form</h2>
+
+        <form action="#" method="get">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="course">Choose Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="btech">B.Tech CSE</option>
+                <option value="bba">BBA</option>
+                <option value="bca">BCA</option>
+            </select>
+
+            <label for="message">Additional Information:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+
+        <p>Fill in all required fields before submitting.</p>
+    </section>
+
+    <aside>
+        <h2>Important Notice</h2>
+        <p>Students should check the university website regularly
+           for examination schedules and announcements.</p>
+    </aside>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: studenthelp@chitkara.edu.in</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Chitkara University Student Portal</p>
+</footer>
+
+</body>
+</html>

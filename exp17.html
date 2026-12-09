@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Effects</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+            animation: move 2s infinite alternate;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 50px auto;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 150px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-20px);
+            }
+            to {
+                transform: translateX(20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Effects</h1>
+
+    <div class="card">
+        <img src="https://placehold.co/300x200?text=Product" alt="Product">
+
+        <h2>My Product</h2>
+
+        <p>Welcome to my website.</p>
+
+        <button>Click Me</button>
+    </div>
+
+</body>
+</html>

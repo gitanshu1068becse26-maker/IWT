@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        h2 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .info {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        /* ID Selector */
+        #student {
+            color: darkgreen;
+            font-size: 22px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 5px;
+        }
+
+        /* Combined Selector */
+        div p {
+            color: purple;
+            font-style: italic;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: red;
+        }
+
+        .special {
+            color: orange;
+        }
+
+        #unique {
+            color: green;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Arial;
+            color: brown;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Profile</h2>
+
+    <div class="profile">
+
+        <h3 id="student">Personal Information</h3>
+
+        <div class="info">
+            <p>Name: Gitanshu Gupta</p>
+            <p>Course: B.Tech CSE</p>
+            <p>University: Chitkara University</p>
+            <p>City: Bathinda, Punjab</p>
+        </div>
+
+        <h3>Contact Information</h3>
+
+        <p>Email:</p>
+        <input type="email" placeholder="Enter your email">
+
+        <h3>Specificity Example</h3>
+
+        <p>This is an element selector.</p>
+        <p class="special">This is a class selector.</p>
+        <p id="unique" class="special">This is an ID selector.</p>
+
+    </div>
+
+</body>
+</html>
